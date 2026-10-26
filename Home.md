@@ -19,5 +19,6 @@ Bienvenido a la wiki del estudio. Acá está toda la documentación del proyecto
 ## Enlaces rápidos
 
 - **Backlog:** [GitHub Projects](https://github.com/users/Arested24/projects/2)
+- **Planificación (Excel):** [tareas con fechas, sprints y reuniones](https://raw.githubusercontent.com/wiki/Arested24/hair-say/Planificacion_Hair_Say.xlsx)
 - **Comunicación diaria:** Discord del estudio
 - **Documentos firmados:** Drive del equipo

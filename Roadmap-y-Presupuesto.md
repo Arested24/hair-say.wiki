@@ -10,7 +10,42 @@
 | M4 Beta | 9–10 | 18–21 | Contenido completo, audio, optimización y QA con Whitethorn |
 | M5 Lanzamiento | 11–12 | 22–26 | Lanzamiento en Steam y build entregada para el porteo a consolas |
 
-El detalle de las 86 tareas está en el [backlog de GitHub Projects](https://github.com/users/Arested24/projects/2). La velocidad real del equipo se mide en los sprints 1 y 2, y el margen de capacidad cubre bugs e imprevistos: así evitamos el crunch.
+📥 **[Descargar la planificación completa (Excel)](https://raw.githubusercontent.com/wiki/Arested24/hair-say/Planificacion_Hair_Say.xlsx)**: las 86 tareas con fechas, dependencias y Gantt, el calendario de sprints y la organización de reuniones.
+
+El detalle de las tareas también está en el [backlog de GitHub Projects](https://github.com/users/Arested24/projects/2). La velocidad real del equipo se mide en los sprints 1 y 2, y el margen de capacidad cubre bugs e imprevistos: así evitamos el crunch.
+
+## Calendario de sprints
+
+| Sprint | Fechas | Épica | Nota |
+|---:|---|---|---|
+| 1 | 02/11 – 15/11/2026 | M1 Prototipo | Arranque del proyecto |
+| 2 | 16/11 – 29/11/2026 | M1 Prototipo | |
+| 3 | 30/11 – 13/12/2026 | M1 Prototipo | |
+| 4 | 14/12 – 27/12/2026 | M1 Prototipo | **Cierre de M1** |
+| 5 | 28/12/2026 – 10/01/2027 | M2 Vertical Slice | |
+| 6 | 11/01 – 24/01/2027 | M2 Vertical Slice | |
+| 7 | 25/01 – 07/02/2027 | M2 Vertical Slice | |
+| 8 | 08/02 – 21/02/2027 | M2 Vertical Slice | |
+| 9 | 22/02 – 07/03/2027 | M2 Vertical Slice | |
+| 10 | 08/03 – 21/03/2027 | M2 Vertical Slice | Colchón · **Cierre de M2** |
+| 11 | 22/03 – 04/04/2027 | M3 Demo Next Fest | |
+| 12 | 05/04 – 18/04/2027 | M3 Demo Next Fest | |
+| 13 | 19/04 – 02/05/2027 | M3 Demo Next Fest | |
+| 14 | 03/05 – 16/05/2027 | M3 Demo Next Fest | |
+| 15 | 17/05 – 30/05/2027 | M3 Demo Next Fest | Colchón: pulido de la demo |
+| 16 | 31/05 – 13/06/2027 | M3 Demo Next Fest | Colchón: pulido de la demo |
+| 17 | 14/06 – 27/06/2027 | M3 Demo Next Fest | Colchón y Steam Next Fest · **Cierre de M3** |
+| 18 | 28/06 – 11/07/2027 | M4 Beta | |
+| 19 | 12/07 – 25/07/2027 | M4 Beta | |
+| 20 | 26/07 – 08/08/2027 | M4 Beta | |
+| 21 | 09/08 – 22/08/2027 | M4 Beta | **Cierre de M4** |
+| 22 | 23/08 – 05/09/2027 | M5 Lanzamiento | |
+| 23 | 06/09 – 19/09/2027 | M5 Lanzamiento | |
+| 24 | 20/09 – 03/10/2027 | M5 Lanzamiento | Colchón de lanzamiento |
+| 25 | 04/10 – 17/10/2027 | M5 Lanzamiento | Colchón de lanzamiento |
+| 26 | 18/10 – 31/10/2027 | M5 Lanzamiento | Lanzamiento en Steam · **Cierre de M5** |
+
+Los sprints marcados como colchón quedan sin tareas a propósito: absorben bugs, pulido e imprevistos antes de cada hito grande.
 
 ## Presupuesto
 
